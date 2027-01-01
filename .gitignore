@@ -1,0 +1,7 @@
+# personal runtime log
+DialWheel-signals.log
+# local builds stay out of the repo; the published exe lives in download/
+*.exe
+!download/DialWheel.exe
+bin/
+obj/
